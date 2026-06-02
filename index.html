@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Techfest IIT Bombay | 30th Edition — Cyborg Awakening</title>
+  <meta name="description" content="Techfest IIT Bombay — Asia's largest Science &amp; Technology Festival. 30th Historic Edition. 1,80,000+ footfall, 300+ events, international robowars, EDM pro-nites, and more." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Scanline overlay -->
+<div class="scanline" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAVIGATION
+============================================================ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-logo" aria-label="Techfest IIT Bombay Home">
+    <!-- IIT Bombay Emblem -->
+    <div class="logo-badge" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="44" height="44" role="img" aria-label="IIT Bombay logo">
+        <!-- Outer gear ring -->
+        <circle cx="100" cy="96" r="78" fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="3"/>
+        <g fill="rgba(0,229,255,0.9)">
+          <rect x="96" y="8"   width="8" height="13" rx="2"/>
+          <rect x="96" y="171" width="8" height="13" rx="2"/>
+          <rect x="156" y="36"  width="8" height="13" rx="2" transform="rotate(30 160 42.5)"/>
+          <rect x="36"  y="135" width="8" height="13" rx="2" transform="rotate(30 40 141.5)"/>
+          <rect x="170" y="92"  width="13" height="8" rx="2"/>
+          <rect x="17"  y="92"  width="13" height="8" rx="2"/>
+          <rect x="156" y="135" width="8" height="13" rx="2" transform="rotate(-30 160 141.5)"/>
+          <rect x="36"  y="36"  width="8" height="13" rx="2" transform="rotate(-30 40 42.5)"/>
+          <rect x="124" y="14"  width="8" height="13" rx="2" transform="rotate(15 128 20.5)"/>
+          <rect x="68"  y="165" width="8" height="13" rx="2" transform="rotate(15 72 171.5)"/>
+          <rect x="164" y="63"  width="8" height="13" rx="2" transform="rotate(60 168 69.5)"/>
+          <rect x="28"  y="110" width="8" height="13" rx="2" transform="rotate(60 32 116.5)"/>
+          <rect x="164" y="116" width="8" height="13" rx="2" transform="rotate(-60 168 122.5)"/>
+          <rect x="28"  y="63"  width="8" height="13" rx="2" transform="rotate(-60 32 69.5)"/>
+          <rect x="68"  y="14"  width="8" height="13" rx="2" transform="rotate(-15 72 20.5)"/>
+          <rect x="124" y="165" width="8" height="13" rx="2" transform="rotate(-15 128 171.5)"/>
+        </g>
+        <circle cx="100" cy="96" r="66" fill="none" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+        <!-- Lotus -->
+        <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.6">
+          <path d="M100 52 Q104 62 100 72 Q96 62 100 52Z"   fill="rgba(0,229,255,0.15)"/>
+          <path d="M84 56  Q90 66 88 76 Q82 68 84 56Z"      fill="rgba(0,229,255,0.1)"/>
+          <path d="M116 56 Q110 66 112 76 Q118 68 116 56Z"  fill="rgba(0,229,255,0.1)"/>
+          <path d="M70 66  Q78 74 78 84 Q70 78 70 66Z"      fill="rgba(0,229,255,0.08)"/>
+          <path d="M130 66 Q122 74 122 84 Q130 78 130 66Z"  fill="rgba(0,229,255,0.08)"/>
+          <path d="M60 80  Q70 86 72 96 Q62 92 60 80Z"      fill="rgba(0,229,255,0.06)"/>
+          <path d="M140 80 Q130 86 128 96 Q138 92 140 80Z"  fill="rgba(0,229,255,0.06)"/>
+          <path d="M100 72 Q100 85 100 96" stroke-width="1.8"/>
+          <path d="M100 80 Q93 84 88 90"  stroke-width="1"/>
+          <path d="M100 80 Q107 84 112 90" stroke-width="1"/>
+          <ellipse cx="100" cy="72" rx="8" ry="4" fill="rgba(0,229,255,0.2)"/>
+        </g>
+        <!-- Open book -->
+        <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.5">
+          <path d="M68 96  Q84 93 100 96  L100 118 Q84 115 68 118Z"  fill="rgba(0,229,255,0.08)"/>
+          <path d="M100 96 Q116 93 132 96 L132 118 Q116 115 100 118Z" fill="rgba(0,229,255,0.08)"/>
+          <line x1="100" y1="96"  x2="100" y2="118" stroke-width="2"/>
+          <line x1="74"  y1="102" x2="96"  y2="101" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+          <line x1="74"  y1="107" x2="96"  y2="106" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+          <line x1="74"  y1="112" x2="96"  y2="111" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+          <line x1="104" y1="101" x2="126" y2="102" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+          <line x1="104" y1="106" x2="126" y2="107" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+          <line x1="104" y1="111" x2="126" y2="112" stroke-width="0.8" stroke="rgba(0,229,255,0.5)"/>
+        </g>
+        <!-- Banner -->
+        <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.4">
+          <path d="M56 130 Q100 126 144 130 Q144 142 100 138 Q56 142 56 130Z" fill="rgba(0,229,255,0.1)"/>
+          <path d="M56 130 L50 136 L58 136"/>
+          <path d="M144 130 L150 136 L142 136"/>
+        </g>
+        <!-- Arc text -->
+        <path id="arcTop" d="M 28 96 A 72 72 0 0 1 172 96" fill="none"/>
+        <text font-family="Arial,sans-serif" font-size="7.8" fill="rgba(0,229,255,0.85)" font-weight="bold" letter-spacing="0.5">
+          <textPath href="#arcTop" startOffset="6%">INDIAN INSTITUTE OF TECHNOLOGY BOMBAY</textPath>
+        </text>
+        <!-- Motto -->
+        <text x="100" y="138" text-anchor="middle" font-family="serif" font-size="6.5" fill="rgba(0,229,255,0.8)" font-style="italic">ज्ञानम् परमम् ध्येयम्</text>
+      </svg>
+    </div>
+    <div>
+      <div class="logo-text-main">TECHFEST</div>
+      <div class="logo-text-sub">IIT Bombay</div>
+    </div>
+  </a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="#events">Events</a></li>
+    <li><a href="#technoholix">Pro-Nites</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#sponsors">Sponsors</a></li>
+    <li><a href="#footer">Contact</a></li>
+    <li><a href="#" class="nav-cta" id="nav-register">Register</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="#events">Events</a>
+  <a href="#technoholix">Pro-Nites</a>
+  <a href="#why">About</a>
+  <a href="#sponsors">Sponsors</a>
+  <a href="#footer">Contact</a>
+  <a href="#" class="nav-cta">Register Now</a>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+============================================================ -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-bg-radial"   aria-hidden="true"></div>
+  <div class="hero-grid-lines"  aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-edition-badge" aria-label="30th historic edition">
+      <span class="dot" aria-hidden="true"></span>
+      <span>30th Historic Edition · 2026</span>
+    </div>
+
+    <h1 class="hero-h1">
+      <span class="line1">Where Tech Meets</span>
+      <span class="line2" data-text="Scale, Energy,">Scale, Energy,</span>
+      <span class="line1">&amp; Real Impact.</span>
+    </h1>
+
+    <p class="hero-sub">
+      <strong>Asia's largest Science &amp; Technology Festival</strong> returns for its milestone 30th edition at IIT Bombay — three days of innovation, competition, discovery, and electrifying energy.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#" class="btn-primary" id="hero-register-btn" role="button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Register Now
+      </a>
+      <a href="#events" class="btn-secondary" role="button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        Explore Events
+      </a>
+    </div>
+
+    <div class="hero-stats-row" role="list" aria-label="Festival statistics">
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-num">180K+</div>
+        <div class="hero-stat-label">Footfall</div>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-num">300+</div>
+        <div class="hero-stat-label">Events</div>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-num">3</div>
+        <div class="hero-stat-label">Epic Days</div>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <div class="hero-stat-num" style="color:var(--magenta);text-shadow:0 0 16px rgba(224,64,251,0.5);">XXX</div>
+        <div class="hero-stat-label">30th Edition</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cyborg SVG visual -->
+  <div class="hero-visual" aria-hidden="true">
+    <div class="cyborg-svg-wrap">
+      <svg viewBox="0 0 520 560" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%"   stop-color="#00e5ff" stop-opacity="0.9"/>
+            <stop offset="40%"  stop-color="#2979ff" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#080c12"  stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%"   stop-color="#00e5ff" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+          <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+          <filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+          <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%"   stop-color="#1a2a3a"/>
+            <stop offset="100%" stop-color="#080c12"/>
+          </linearGradient>
+          <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%"   stop-color="#3d5066"/>
+            <stop offset="50%"  stop-color="#1e2d3d"/>
+            <stop offset="100%" stop-color="#0d1825"/>
+          </linearGradient>
+          <linearGradient id="eyeGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%"   stop-color="#00e5ff"/>
+            <stop offset="100%" stop-color="#2979ff"/>
+          </linearGradient>
+        </defs>
+        <!-- Ambient glow -->
+        <ellipse cx="260" cy="280" rx="240" ry="240" fill="url(#outerGlow)" filter="url(#blur8)"/>
+        <!-- Torso -->
+        <path d="M170 280 L170 440 Q260 460 350 440 L350 280 Q310 265 260 260 Q210 265 170 280Z" fill="url(#bodyGrad)" stroke="#1e3a52" stroke-width="1.5"/>
+        <path d="M195 295 L195 410 Q260 425 325 410 L325 295 Q285 283 260 280 Q235 283 195 295Z" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <!-- Core -->
+        <circle cx="260" cy="350" r="36" fill="rgba(0,229,255,0.05)" stroke="rgba(0,229,255,0.3)" stroke-width="1"/>
+        <circle cx="260" cy="350" r="26" fill="rgba(0,229,255,0.08)" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+        <circle cx="260" cy="350" r="16" fill="url(#coreGrad)" filter="url(#blur4)"/>
+        <circle cx="260" cy="350" r="8"  fill="#00e5ff" opacity="0.9"/>
+        <!-- Circuit lines -->
+        <line x1="260" y1="316" x2="260" y2="334" stroke="rgba(0,229,255,0.4)" stroke-width="1"/>
+        <line x1="224" y1="350" x2="244" y2="350" stroke="rgba(0,229,255,0.4)" stroke-width="1"/>
+        <line x1="276" y1="350" x2="296" y2="350" stroke="rgba(0,229,255,0.4)" stroke-width="1"/>
+        <line x1="260" y1="366" x2="260" y2="384" stroke="rgba(0,229,255,0.4)" stroke-width="1"/>
+        <path d="M220 310 L240 310 L240 320 L220 320Z" fill="none" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <path d="M280 310 L300 310 L300 320 L280 320Z" fill="none" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <path d="M220 380 L240 380 L240 390 L220 390Z" fill="none" stroke="rgba(41,121,255,0.3)" stroke-width="1"/>
+        <path d="M280 380 L300 380 L300 390 L280 390Z" fill="none" stroke="rgba(41,121,255,0.3)" stroke-width="1"/>
+        <!-- Arms -->
+        <path d="M170 285 Q130 300 115 380 L135 390 Q145 330 175 315Z" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.15)" stroke-width="1.5"/>
+        <path d="M115 380 L100 440 L130 445 L140 390Z"                  fill="url(#metalGrad)" stroke="rgba(0,229,255,0.15)" stroke-width="1.5"/>
+        <path d="M350 285 Q390 300 405 380 L385 390 Q375 330 345 315Z" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.15)" stroke-width="1.5"/>
+        <path d="M405 380 L420 440 L390 445 L380 390Z"                  fill="url(#metalGrad)" stroke="rgba(0,229,255,0.15)" stroke-width="1.5"/>
+        <!-- Shoulder pads -->
+        <path d="M160 270 Q155 250 175 245 Q185 240 195 255 L185 285 Q170 288 160 270Z" fill="#0d1825" stroke="rgba(0,229,255,0.3)" stroke-width="1.5"/>
+        <path d="M360 270 Q365 250 345 245 Q335 240 325 255 L335 285 Q350 288 360 270Z" fill="#0d1825" stroke="rgba(0,229,255,0.3)" stroke-width="1.5"/>
+        <!-- Head -->
+        <path d="M200 180 Q200 120 260 115 Q320 120 320 180 L315 240 Q285 255 260 255 Q235 255 205 240Z" fill="url(#bodyGrad)" stroke="rgba(0,229,255,0.25)" stroke-width="1.5"/>
+        <path d="M200 180 Q202 165 260 162 Q318 165 320 180" fill="none" stroke="rgba(0,229,255,0.4)" stroke-width="2"/>
+        <path d="M202 185 L202 240 Q210 253 220 255" fill="none" stroke="rgba(0,229,255,0.15)" stroke-width="1"/>
+        <path d="M318 185 L318 240 Q310 253 300 255" fill="none" stroke="rgba(0,229,255,0.15)" stroke-width="1"/>
+        <!-- Eyes -->
+        <rect x="221" y="185" width="34" height="14" rx="7" fill="url(#eyeGrad)" opacity="0.9" filter="url(#blur2)"/>
+        <rect x="221" y="185" width="34" height="14" rx="7" fill="none" stroke="rgba(0,229,255,0.7)" stroke-width="1"/>
+        <rect x="265" y="185" width="34" height="14" rx="7" fill="url(#eyeGrad)" opacity="0.9" filter="url(#blur2)"/>
+        <rect x="265" y="185" width="34" height="14" rx="7" fill="none" stroke="rgba(0,229,255,0.7)" stroke-width="1"/>
+        <circle cx="238" cy="192" r="4" fill="#00e5ff"/>
+        <circle cx="282" cy="192" r="4" fill="#00e5ff"/>
+        <circle cx="238" cy="192" r="2" fill="#fff"/>
+        <circle cx="282" cy="192" r="2" fill="#fff"/>
+        <!-- Face details -->
+        <path d="M230 215 Q260 225 290 215" stroke="rgba(0,229,255,0.2)" stroke-width="1" fill="none"/>
+        <rect x="250" y="225" width="20" height="8" rx="4" fill="rgba(0,229,255,0.15)" stroke="rgba(0,229,255,0.3)" stroke-width="1"/>
+        <!-- Fin -->
+        <path d="M250 115 L255 85 L260 80 L265 85 L270 115" fill="#0d1825" stroke="rgba(0,229,255,0.3)" stroke-width="1.5"/>
+        <line x1="260" y1="82" x2="260" y2="112" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+        <!-- Neck -->
+        <rect x="242" y="254" width="36" height="28" rx="4" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.15)" stroke-width="1"/>
+        <line x1="252" y1="258" x2="252" y2="278" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <line x1="260" y1="256" x2="260" y2="280" stroke="rgba(0,229,255,0.3)" stroke-width="1"/>
+        <line x1="268" y1="258" x2="268" y2="278" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <!-- Orbiting rings -->
+        <ellipse cx="260" cy="350" rx="80"  ry="20" fill="none" stroke="rgba(0,229,255,0.15)" stroke-width="1" stroke-dasharray="6 4" style="animation:spin-slow 8s linear infinite;transform-origin:260px 350px"/>
+        <ellipse cx="260" cy="350" rx="110" ry="28" fill="none" stroke="rgba(41,121,255,0.12)" stroke-width="1" stroke-dasharray="4 6" style="animation:spin-rev 12s linear infinite;transform-origin:260px 350px"/>
+        <!-- Circuit traces -->
+        <path d="M210 320 L210 300 L230 300" fill="none" stroke="rgba(0,229,255,0.15)" stroke-width="1"/>
+        <path d="M310 320 L310 300 L290 300" fill="none" stroke="rgba(0,229,255,0.15)" stroke-width="1"/>
+        <path d="M210 400 L210 420 L230 420" fill="none" stroke="rgba(41,121,255,0.15)" stroke-width="1"/>
+        <path d="M310 400 L310 420 L290 420" fill="none" stroke="rgba(41,121,255,0.15)" stroke-width="1"/>
+        <!-- Energy nodes -->
+        <circle cx="210" cy="300" r="3" fill="rgba(0,229,255,0.6)" style="animation:flicker 2s infinite"/>
+        <circle cx="310" cy="300" r="3" fill="rgba(0,229,255,0.6)" style="animation:flicker 2.3s infinite 0.5s"/>
+        <circle cx="210" cy="420" r="3" fill="rgba(41,121,255,0.7)" style="animation:flicker 1.8s infinite 1s"/>
+        <circle cx="310" cy="420" r="3" fill="rgba(41,121,255,0.7)" style="animation:flicker 2.5s infinite 0.2s"/>
+        <!-- Legs -->
+        <path d="M210 440 L200 540 L225 540 L240 440Z" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.12)" stroke-width="1"/>
+        <path d="M310 440 L320 540 L295 540 L280 440Z" fill="url(#metalGrad)" stroke="rgba(0,229,255,0.12)" stroke-width="1"/>
+        <rect x="202" y="490" width="38" height="14" rx="4" fill="#0d1825" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <rect x="280" y="490" width="38" height="14" rx="4" fill="#0d1825" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+        <!-- HUD crosshairs -->
+        <g stroke="rgba(0,229,255,0.25)" stroke-width="1" fill="none">
+          <line x1="80"  y1="200" x2="90"  y2="200"/><line x1="85"  y1="195" x2="85"  y2="205"/>
+          <line x1="440" y1="200" x2="430" y2="200"/><line x1="435" y1="195" x2="435" y2="205"/>
+          <line x1="80"  y1="450" x2="90"  y2="450"/><line x1="85"  y1="445" x2="85"  y2="455"/>
+          <line x1="440" y1="450" x2="430" y2="450"/><line x1="435" y1="445" x2="435" y2="455"/>
+        </g>
+        <rect x="100" y="0" width="320" height="2" fill="rgba(0,229,255,0.15)" style="animation:scan 4s ease-in-out infinite"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MARQUEE / STATS TICKER
+============================================================ -->
+<section id="marquee" aria-label="Festival statistics ticker">
+  <div class="marquee-track" aria-live="off">
+    <div class="marquee-item"><span class="marquee-dot c"></span>1,80,000+ Footfall</div>
+    <div class="marquee-item"><span class="marquee-dot m"></span>3 Days of Tech</div>
+    <div class="marquee-item"><span class="marquee-dot r"></span>300+ Events</div>
+    <div class="marquee-item"><span class="marquee-dot g"></span>30th Historic Edition</div>
+    <div class="marquee-item"><span class="marquee-dot c"></span>Asia's Largest S&amp;T Fest</div>
+    <div class="marquee-item"><span class="marquee-dot m"></span>International Robowars</div>
+    <div class="marquee-item"><span class="marquee-dot r"></span>IIT Bombay · 2026</div>
+    <div class="marquee-item"><span class="marquee-dot g"></span>EDM Pro-Nites</div>
+    <!-- Duplicate for seamless loop -->
+    <div class="marquee-item"><span class="marquee-dot c"></span>1,80,000+ Footfall</div>
+    <div class="marquee-item"><span class="marquee-dot m"></span>3 Days of Tech</div>
+    <div class="marquee-item"><span class="marquee-dot r"></span>300+ Events</div>
+    <div class="marquee-item"><span class="marquee-dot g"></span>30th Historic Edition</div>
+    <div class="marquee-item"><span class="marquee-dot c"></span>Asia's Largest S&amp;T Fest</div>
+    <div class="marquee-item"><span class="marquee-dot m"></span>International Robowars</div>
+    <div class="marquee-item"><span class="marquee-dot r"></span>IIT Bombay · 2026</div>
+    <div class="marquee-item"><span class="marquee-dot g"></span>EDM Pro-Nites</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EVENTS — BENTO BOX GRID
+============================================================ -->
+<section id="events" aria-labelledby="events-heading">
+  <div class="container">
+    <div class="section-label">02 / Events</div>
+    <h2 class="section-h2" id="events-heading">The <span class="neon-cyan">Arena</span> Awaits.</h2>
+    <p class="section-desc">From nationwide robotics zonals to hands-on workshops, high-voltage battles, and global summits — every corner of Techfest pushes the boundary.</p>
+
+    <div class="bento-grid" role="list">
+
+      <!-- Card 1: Robotics, AI & Coding -->
+      <article class="bento-card bento-c1 reveal" role="listitem" aria-label="Robotics, AI and Coding">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="50" height="50" rx="10" stroke="rgba(0,229,255,0.3)" stroke-width="1.5"/>
+            <rect x="8" y="8" width="36" height="36" rx="6"  fill="rgba(0,229,255,0.05)" stroke="rgba(0,229,255,0.2)" stroke-width="1"/>
+            <circle cx="26" cy="22" r="7" stroke="#00e5ff" stroke-width="1.5" fill="rgba(0,229,255,0.1)"/>
+            <path d="M20 35 Q26 30 32 35" stroke="#00e5ff" stroke-width="1.5" fill="none"/>
+            <path d="M15 18 L12 18 L12 26" stroke="rgba(0,229,255,0.5)" stroke-width="1.5"/>
+            <path d="M37 18 L40 18 L40 26" stroke="rgba(0,229,255,0.5)" stroke-width="1.5"/>
+            <circle cx="26" cy="22" r="3" fill="#00e5ff"/>
+          </svg>
+        </div>
+        <span class="card-tag tag-cyan">Flagship</span>
+        <h3 class="card-title">Robotics, AI<br>&amp; Coding</h3>
+        <p class="card-desc">Compete in autonomous robotics challenges, machine learning hackathons, and algorithmic warfare. From beginners to champions — the arena welcomes all.</p>
+        <div class="card-highlight">Nationwide Regional Zonals Across India</div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Card 2: Workshops -->
+      <article class="bento-card bento-c2 reveal" role="listitem" aria-label="Hands-on Workshops" style="transition-delay:0.1s">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 44 L8 20 L26 8 L44 20 L44 44Z" stroke="rgba(41,121,255,0.4)" stroke-width="1.5" fill="rgba(41,121,255,0.05)"/>
+            <rect x="18" y="30" width="16" height="14" rx="2" stroke="#2979ff" stroke-width="1.5" fill="rgba(41,121,255,0.1)"/>
+            <path d="M22 30 L22 26 L30 26 L30 30" stroke="#2979ff" stroke-width="1.5" fill="none"/>
+            <circle cx="26" cy="20" r="4" stroke="#6fa3ff" stroke-width="1.5" fill="rgba(41,121,255,0.1)"/>
+          </svg>
+        </div>
+        <span class="card-tag tag-blue">Hands-On</span>
+        <h3 class="card-title">Workshops &amp;<br>Masterclasses</h3>
+        <p class="card-desc">Deep-dive technical sessions led by industry veterans and IIT researchers. Hardware hacking, AI deployments, and beyond.</p>
+        <div class="card-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Card 3: Robowars (tall) -->
+      <article class="bento-card bento-c3 reveal" role="listitem" aria-label="International Robowars" style="transition-delay:0.2s">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div class="spark" style="left:30%;top:10%;height:40px;background:linear-gradient(to bottom,var(--gold),transparent);animation-delay:0.3s;"></div>
+        <div class="spark" style="left:60%;top:5% ;height:60px;background:linear-gradient(to bottom,var(--crimson),transparent);animation-delay:0.8s;"></div>
+        <div class="spark" style="left:80%;top:15%;height:30px;background:linear-gradient(to bottom,var(--gold),transparent);animation-delay:1.4s;"></div>
+        <span class="card-tag tag-red">International</span>
+        <div class="metal-text">ROBO<br>WARS</div>
+        <h3 class="card-title" style="color:var(--crimson);text-shadow:0 0 16px rgba(255,23,68,0.5);">Metal Meets<br>Mayhem.</h3>
+        <p class="card-desc">Watch machines tear each other apart. International teams, 250 kg bots, and a crowd hungry for destruction.</p>
+        <div class="card-arrow" style="border-color:rgba(255,23,68,0.3);color:#ff6b87;" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Card 4: Summits -->
+      <article class="bento-card bento-c4 reveal" role="listitem" aria-label="Summits and Guest Lectures" style="transition-delay:0.15s">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="26" cy="26" r="22" stroke="rgba(224,64,251,0.3)" stroke-width="1.5" fill="rgba(224,64,251,0.05)"/>
+            <path d="M14 32 L20 22 L26 28 L32 18 L38 32Z" stroke="#e040fb" stroke-width="1.5" fill="rgba(224,64,251,0.1)"/>
+            <circle cx="26" cy="26" r="3" fill="#e040fb"/>
+          </svg>
+        </div>
+        <span class="card-tag tag-mag">Summits</span>
+        <h3 class="card-title">Summits &amp;<br>Lectures</h3>
+        <p class="card-desc">Visionaries, Nobel laureates, and startup founders on one stage.</p>
+        <div class="card-arrow" style="border-color:rgba(224,64,251,0.3);color:var(--magenta);" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Card 5: Exhibitions -->
+      <article class="bento-card bento-c5 reveal" role="listitem" aria-label="Tech Exhibitions" style="transition-delay:0.25s">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="14" width="36" height="24" rx="4" stroke="rgba(255,214,0,0.4)" stroke-width="1.5" fill="rgba(255,214,0,0.05)"/>
+            <path d="M18 38 L18 44 M34 38 L34 44" stroke="rgba(255,214,0,0.4)" stroke-width="1.5"/>
+            <path d="M14 44 L38 44" stroke="rgba(255,214,0,0.4)" stroke-width="1.5"/>
+            <circle cx="26" cy="26" r="6" stroke="#ffd600" stroke-width="1.5" fill="rgba(255,214,0,0.08)"/>
+            <circle cx="26" cy="26" r="2" fill="#ffd600"/>
+          </svg>
+        </div>
+        <span class="card-tag tag-gold">Expo</span>
+        <h3 class="card-title">Tech<br>Exhibitions</h3>
+        <p class="card-desc">Next-gen hardware, startups, and cutting-edge research demos.</p>
+        <div class="card-arrow" style="border-color:rgba(255,214,0,0.3);color:var(--gold);" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Card 6: Online & Zonals -->
+      <article class="bento-card bento-c6 reveal" role="listitem" aria-label="Online and Zonal Competitions" style="transition-delay:0.3s">
+        <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
+        <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+        <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
+          <div>
+            <span class="card-tag tag-cyan">Global</span>
+            <h3 class="card-title">Online &amp; Zonal<br>Competitions</h3>
+            <p class="card-desc" style="max-width:340px;">Participate from anywhere in India. Qualify online, compete at regionals, and earn your spot at the grand finale.</p>
+          </div>
+          <div style="flex:1;min-width:120px;display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;">
+            <div style="padding:10px 16px;border:1px solid rgba(0,229,255,0.2);border-radius:6px;font-family:var(--font-hud);font-size:10px;letter-spacing:2px;color:var(--cyan);">Online</div>
+            <div style="padding:10px 16px;border:1px solid rgba(0,229,255,0.2);border-radius:6px;font-family:var(--font-hud);font-size:10px;letter-spacing:2px;color:var(--cyan);">Regional</div>
+            <div style="padding:10px 16px;border:1px solid rgba(0,229,255,0.2);border-radius:6px;font-family:var(--font-hud);font-size:10px;letter-spacing:2px;color:var(--cyan);">Finals</div>
+          </div>
+        </div>
+        <div class="card-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TECHNOHOLIX — PRO-NITES
+============================================================ -->
+<section id="technoholix" aria-labelledby="technoholix-heading">
+  <div class="laser-left"  aria-hidden="true"></div>
+  <div class="laser-right" aria-hidden="true"></div>
+  <div class="laser-beam" style="top:20%;width:40%;left:5%;" aria-hidden="true"></div>
+  <div class="laser-beam" style="top:60%;width:35%;right:5%;background:linear-gradient(90deg,transparent,var(--blue),transparent);" aria-hidden="true"></div>
+  <div class="laser-beam" style="top:80%;width:55%;left:20%;animation-delay:1s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="technoholix-header reveal">
+      <div class="section-label">04 / Pro-Nites</div>
+      <h2 class="section-h2" id="technoholix-heading">Technoholix:<br><span>The After-Hours Cyber Rave.</span></h2>
+      <p class="section-desc">When the sun sets on Techfest, the real show begins. International EDM artists, blinding laser rigs, and 20,000+ souls moving as one pulse in the dark.</p>
+    </header>
+
+    <div class="artist-grid reveal">
+
+      <!-- Featured artist -->
+      <div class="artist-card featured" aria-label="Featured EDM Artist">
+        <div class="artist-img-wrap">
+          <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <defs>
+              <radialGradient id="edmGrad1" cx="30%" cy="50%" r="70%">
+                <stop offset="0%"   stop-color="#e040fb" stop-opacity="0.5"/>
+                <stop offset="60%"  stop-color="#2979ff" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#04060a" stop-opacity="1"/>
+              </radialGradient>
+            </defs>
+            <rect width="600" height="380" fill="#04060a"/>
+            <rect width="600" height="380" fill="url(#edmGrad1)"/>
+            <line x1="100" y1="0" x2="200" y2="380" stroke="rgba(224,64,251,0.15)" stroke-width="60"/>
+            <line x1="300" y1="0" x2="180" y2="380" stroke="rgba(41,121,255,0.12)"  stroke-width="80"/>
+            <line x1="500" y1="0" x2="400" y2="380" stroke="rgba(224,64,251,0.1)"   stroke-width="50"/>
+            <path d="M0 380 Q50 320 80 340 Q110 300 140 320 Q170 290 200 310 Q230 280 260 305 Q290 275 320 300 Q350 270 380 295 Q410 265 440 290 Q470 260 500 285 Q530 255 560 280 L600 380Z" fill="#04060a" opacity="0.8"/>
+            <g opacity="0.4">
+              <rect x="20" y="200" width="8" height="100" rx="4" fill="#e040fb"/>
+              <rect x="35" y="180" width="8" height="120" rx="4" fill="#e040fb"/>
+              <rect x="50" y="210" width="8" height="90"  rx="4" fill="#e040fb"/>
+              <rect x="65" y="170" width="8" height="130" rx="4" fill="#2979ff"/>
+              <rect x="80" y="190" width="8" height="110" rx="4" fill="#2979ff"/>
+            </g>
+            <ellipse cx="300" cy="320" rx="200" ry="60" fill="rgba(224,64,251,0.12)" filter="url(#blur8)"/>
+            <text x="300" y="180" text-anchor="middle" font-family="Orbitron,monospace" font-size="52" font-weight="900" fill="white" opacity="0.15">ARTIST 01</text>
+          </svg>
+        </div>
+        <div class="artist-gradient"></div>
+        <div class="artist-info">
+          <div class="edm-badge"><span>●</span> Live International Act</div>
+          <div class="artist-type">Headliner · Night 1</div>
+          <div class="artist-name">TBA · 2026</div>
+        </div>
+      </div>
+
+      <!-- Artist 2 -->
+      <div class="artist-card" aria-label="EDM Artist Night 2">
+        <div class="artist-img-wrap">
+          <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <defs>
+              <radialGradient id="edmGrad2" cx="50%" cy="40%" r="60%">
+                <stop offset="0%"   stop-color="#2979ff" stop-opacity="0.6"/>
+                <stop offset="100%" stop-color="#04060a" stop-opacity="1"/>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="380" fill="#04060a"/>
+            <rect width="300" height="380" fill="url(#edmGrad2)"/>
+            <line x1="150" y1="0" x2="80" y2="380" stroke="rgba(41,121,255,0.2)" stroke-width="80"/>
+            <ellipse cx="150" cy="300" rx="120" ry="40" fill="rgba(41,121,255,0.15)" filter="url(#blur8)"/>
+            <path d="M0 380 Q50 330 80 355 Q120 310 150 330 Q180 305 220 325 Q250 300 300 320 L300 380Z" fill="#04060a"/>
+            <text x="150" y="200" text-anchor="middle" font-family="Orbitron,monospace" font-size="28" font-weight="900" fill="white" opacity="0.12">ARTIST 02</text>
+          </svg>
+        </div>
+        <div class="artist-gradient" style="background:linear-gradient(to top,rgba(4,6,10,0.96),transparent)"></div>
+        <div class="artist-info">
+          <div class="artist-type">International DJ · Night 2</div>
+          <div class="artist-name">TBA · 2026</div>
+        </div>
+      </div>
+
+      <!-- Artist 3 -->
+      <div class="artist-card" aria-label="EDM Artist Night 3">
+        <div class="artist-img-wrap">
+          <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <defs>
+              <radialGradient id="edmGrad3" cx="50%" cy="50%" r="60%">
+                <stop offset="0%"   stop-color="#00e5ff" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#04060a" stop-opacity="1"/>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="380" fill="#04060a"/>
+            <rect width="300" height="380" fill="url(#edmGrad3)"/>
+            <line x1="50"  y1="0" x2="150" y2="380" stroke="rgba(0,229,255,0.15)" stroke-width="60"/>
+            <line x1="250" y1="0" x2="150" y2="380" stroke="rgba(0,229,255,0.1)"  stroke-width="40"/>
+            <ellipse cx="150" cy="300" rx="120" ry="40" fill="rgba(0,229,255,0.1)" filter="url(#blur8)"/>
+            <path d="M0 380 Q60 320 90 345 Q130 305 160 325 Q190 295 240 315 Q270 290 300 310 L300 380Z" fill="#04060a"/>
+            <text x="150" y="200" text-anchor="middle" font-family="Orbitron,monospace" font-size="28" font-weight="900" fill="white" opacity="0.12">ARTIST 03</text>
+          </svg>
+        </div>
+        <div class="artist-gradient" style="background:linear-gradient(to top,rgba(4,6,10,0.96),transparent)"></div>
+        <div class="artist-info">
+          <div class="artist-type">Special Act · Night 3</div>
+          <div class="artist-name">TBA · 2026</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY ATTEND
+============================================================ -->
+<section id="why" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="section-label">03 / Why Techfest</div>
+        <h2 class="section-h2" id="why-heading">Not Just an Event.<br>A <span class="neon-cyan">Movement.</span></h2>
+        <ul class="why-list">
+          <li class="why-item reveal">
+            <div class="why-icon c"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="2" aria-hidden="true"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+            <div>
+              <div class="why-item-title">Scale Unlike Anything</div>
+              <div class="why-item-desc">1,80,000+ attendees. Asia's largest S&amp;T festival — a magnitude that reshapes perspective and supercharges ambition.</div>
+            </div>
+          </li>
+          <li class="why-item reveal" style="transition-delay:0.1s">
+            <div class="why-icon m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e040fb" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg></div>
+            <div>
+              <div class="why-item-title">World-Class Competitions</div>
+              <div class="why-item-desc">Cash prizes worth crores, international participation, and recognition that follows you through your career.</div>
+            </div>
+          </li>
+          <li class="why-item reveal" style="transition-delay:0.2s">
+            <div class="why-icon b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6fa3ff" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div>
+              <div class="why-item-title">Network with the Best</div>
+              <div class="why-item-desc">Rub shoulders with industry pioneers, startup founders, IIT alumni, and fellow tech enthusiasts from across the globe.</div>
+            </div>
+          </li>
+          <li class="why-item reveal" style="transition-delay:0.3s">
+            <div class="why-icon r"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff6b87" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <div>
+              <div class="why-item-title">The 30th Legacy</div>
+              <div class="why-item-desc">Three decades of turning students into innovators. Be part of history at the most iconic edition ever.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="orbital-wrap" aria-hidden="true">
+        <svg class="orbital-svg" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="orbCenter" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#00e5ff" stop-opacity="0.8"/>
+              <stop offset="50%"  stop-color="#2979ff" stop-opacity="0.4"/>
+              <stop offset="100%" stop-color="transparent"/>
+            </radialGradient>
+          </defs>
+          <circle cx="220" cy="220" r="180" fill="none" stroke="rgba(0,229,255,0.07)" stroke-width="1" stroke-dasharray="8 6"/>
+          <circle cx="220" cy="220" r="140" fill="none" stroke="rgba(0,229,255,0.1)"  stroke-width="1" stroke-dasharray="6 8"/>
+          <circle cx="220" cy="220" r="100" fill="none" stroke="rgba(41,121,255,0.15)" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <circle cx="220" cy="220" r="60"  fill="none" stroke="rgba(0,229,255,0.2)"  stroke-width="1.5"/>
+          <circle cx="220" cy="220" r="40" fill="url(#orbCenter)" filter="url(#blur8)"/>
+          <circle cx="220" cy="220" r="20" fill="rgba(0,229,255,0.3)"/>
+          <circle cx="220" cy="220" r="10" fill="#00e5ff"/>
+          <circle cx="220" cy="40"  r="6" fill="var(--cyan)"    style="animation:spin-slow 8s linear infinite;transform-origin:220px 220px"/>
+          <circle cx="360" cy="220" r="5" fill="var(--blue)"    style="animation:spin-rev 12s linear infinite;transform-origin:220px 220px"/>
+          <circle cx="220" cy="360" r="7" fill="var(--magenta)" style="animation:spin-slow 6s linear infinite;transform-origin:220px 220px"/>
+          <circle cx="80"  cy="220" r="5" fill="var(--gold)"    style="animation:spin-rev 10s linear infinite;transform-origin:220px 220px"/>
+          <line x1="220" y1="0"   x2="220" y2="440" stroke="rgba(0,229,255,0.05)" stroke-width="1"/>
+          <line x1="0"   y1="220" x2="440" y2="220" stroke="rgba(0,229,255,0.05)" stroke-width="1"/>
+          <g stroke="rgba(0,229,255,0.3)" stroke-width="1.5" fill="none">
+            <path d="M20 20 L40 20 L40 40"/>
+            <path d="M420 20 L400 20 L400 40"/>
+            <path d="M20 420 L40 420 L40 400"/>
+            <path d="M420 420 L400 420 L400 400"/>
+          </g>
+          <text x="228" y="36"  font-family="Orbitron,monospace" font-size="9" fill="rgba(0,229,255,0.5)">01</text>
+          <text x="366" y="225" font-family="Orbitron,monospace" font-size="9" fill="rgba(41,121,255,0.5)">02</text>
+          <text x="228" y="372" font-family="Orbitron,monospace" font-size="9" fill="rgba(224,64,251,0.5)">03</text>
+          <text x="60"  y="225" font-family="Orbitron,monospace" font-size="9" fill="rgba(255,214,0,0.5)">04</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SPONSORS STRIP
+============================================================ -->
+<section id="sponsors" aria-labelledby="sponsors-heading">
+  <div class="container">
+    <p class="sponsors-label" id="sponsors-heading">Trusted &amp; Supported By</p>
+    <div class="sponsor-logos" role="list">
+      <div class="sponsor-logo" role="listitem">INTEL</div>
+      <div class="sponsor-logo" role="listitem">MICROSOFT</div>
+      <div class="sponsor-logo" role="listitem">ISRO</div>
+      <div class="sponsor-logo" role="listitem">GOOGLE</div>
+      <div class="sponsor-logo" role="listitem">DRDO</div>
+      <div class="sponsor-logo" role="listitem">TATA</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+          <div class="logo-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="44" height="44" aria-hidden="true">
+              <circle cx="100" cy="96" r="78" fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="3"/>
+              <g fill="rgba(0,229,255,0.9)">
+                <rect x="96" y="8"   width="8" height="13" rx="2"/>
+                <rect x="96" y="171" width="8" height="13" rx="2"/>
+                <rect x="156" y="36"  width="8" height="13" rx="2" transform="rotate(30 160 42.5)"/>
+                <rect x="36"  y="135" width="8" height="13" rx="2" transform="rotate(30 40 141.5)"/>
+                <rect x="170" y="92"  width="13" height="8" rx="2"/>
+                <rect x="17"  y="92"  width="13" height="8" rx="2"/>
+                <rect x="156" y="135" width="8" height="13" rx="2" transform="rotate(-30 160 141.5)"/>
+                <rect x="36"  y="36"  width="8" height="13" rx="2" transform="rotate(-30 40 42.5)"/>
+                <rect x="124" y="14"  width="8" height="13" rx="2" transform="rotate(15 128 20.5)"/>
+                <rect x="68"  y="165" width="8" height="13" rx="2" transform="rotate(15 72 171.5)"/>
+                <rect x="164" y="63"  width="8" height="13" rx="2" transform="rotate(60 168 69.5)"/>
+                <rect x="28"  y="110" width="8" height="13" rx="2" transform="rotate(60 32 116.5)"/>
+                <rect x="164" y="116" width="8" height="13" rx="2" transform="rotate(-60 168 122.5)"/>
+                <rect x="28"  y="63"  width="8" height="13" rx="2" transform="rotate(-60 32 69.5)"/>
+                <rect x="68"  y="14"  width="8" height="13" rx="2" transform="rotate(-15 72 20.5)"/>
+                <rect x="124" y="165" width="8" height="13" rx="2" transform="rotate(-15 128 171.5)"/>
+              </g>
+              <circle cx="100" cy="96" r="66" fill="none" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+              <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.6">
+                <path d="M100 52 Q104 62 100 72 Q96 62 100 52Z"  fill="rgba(0,229,255,0.15)"/>
+                <path d="M84 56  Q90 66 88 76 Q82 68 84 56Z"     fill="rgba(0,229,255,0.1)"/>
+                <path d="M116 56 Q110 66 112 76 Q118 68 116 56Z" fill="rgba(0,229,255,0.1)"/>
+                <path d="M100 72 Q100 85 100 96" stroke-width="1.8"/>
+                <ellipse cx="100" cy="72" rx="8" ry="4" fill="rgba(0,229,255,0.2)"/>
+              </g>
+              <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.5">
+                <path d="M68 96  Q84 93 100 96  L100 118 Q84 115 68 118Z"  fill="rgba(0,229,255,0.08)"/>
+                <path d="M100 96 Q116 93 132 96 L132 118 Q116 115 100 118Z" fill="rgba(0,229,255,0.08)"/>
+                <line x1="100" y1="96" x2="100" y2="118" stroke-width="2"/>
+              </g>
+              <g fill="none" stroke="rgba(0,229,255,0.9)" stroke-width="1.4">
+                <path d="M56 130 Q100 126 144 130 Q144 142 100 138 Q56 142 56 130Z" fill="rgba(0,229,255,0.1)"/>
+              </g>
+              <path id="arcTopF" d="M 28 96 A 72 72 0 0 1 172 96" fill="none"/>
+              <text font-family="Arial,sans-serif" font-size="7.8" fill="rgba(0,229,255,0.85)" font-weight="bold" letter-spacing="0.5">
+                <textPath href="#arcTopF" startOffset="6%">INDIAN INSTITUTE OF TECHNOLOGY BOMBAY</textPath>
+              </text>
+              <text x="100" y="138" text-anchor="middle" font-family="serif" font-size="6.5" fill="rgba(0,229,255,0.8)" font-style="italic">ज्ञानम् परमम् ध्येयम्</text>
+            </svg>
+          </div>
+          <div>
+            <div class="logo-text-main">TECHFEST</div>
+            <div class="logo-text-sub">IIT Bombay</div>
+          </div>
+        </div>
+        <p>Asia's largest Science &amp; Technology Festival. Three decades of innovation, competition, and transformative experiences at IIT Bombay.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Twitter / X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- About column -->
+      <nav class="footer-col" aria-label="About links">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Techfest</a></li>
+          <li><a href="#">History</a></li>
+          <li><a href="#">IIT Bombay</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </nav>
+
+      <!-- Events column -->
+      <nav class="footer-col" aria-label="Events links">
+        <h4>Events</h4>
+        <ul>
+          <li><a href="#">Competitions</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Robowars</a></li>
+          <li><a href="#">Summits</a></li>
+          <li><a href="#">Zonals</a></li>
+        </ul>
+      </nav>
+
+      <!-- Connect column -->
+      <nav class="footer-col" aria-label="Connect links">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Sponsors</a></li>
+          <li><a href="#">Media</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Register</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Techfest, IIT Bombay. All rights reserved. &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Service</a></p>
+      <div class="iitb-badge">A production of <strong>IIT Bombay</strong> &nbsp;·&nbsp; Est. 1958</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Main Script — loaded at end of body for optimal performance -->
+<script src="js/script.js"></script>
+</body>
+</html>
